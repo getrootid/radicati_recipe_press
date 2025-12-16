@@ -9,7 +9,6 @@ install:
   - field_ui
   - text
   - filter
-  - editor
   - ckeditor5
   - text_field_formatter
   - link
