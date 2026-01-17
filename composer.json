@@ -9,8 +9,8 @@
     }
   ],
   "require": {
-    "getrootid/radicati-recipe-admin": "*",
-    "getrootid/radicati-recipe-content-base": "*",
+    "getrootid/radicati-recipe-admin": "^2",
+    "getrootid/radicati-recipe-content-base": "^2",
     "drupal/smart_date": "*",
     "drupal/field_group": "*"
   }
